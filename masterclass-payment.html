@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masterclass Payment - Skip9to5</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="payment.css">
+</head>
+
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="navbar-island" id="navIsland">
+      <div class="logo">
+        <img src="skip.png" alt="Skip9to5 Logo" class="nav-logo-img" />
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#mentors">About Us</a></li>
+        <li><a href="masterclass.html" class="active">Masterclass</a></li>
+        <li><a href="index.html#courses">Courses</a></li>
+        <li><a href="community.html">Community</a></li>
+        <li><a href="index.html#testimonials">Success Stories</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+      <div class="nav-actions"></div>
+      <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <section class="payment-hero">
+    <div class="container">
+      <div class="payment-hero-content" data-animate="fade-up">
+        <span class="payment-hero-badge">&#127891; Skip9to5 Trading Masterclass</span>
+        <h1>Complete Your <span class="payment-highlight">Masterclass Enrollment</span></h1>
+        <p>You're one step away from joining Skip9to5's Trading Masterclass.<br />Seats are <strong>limited</strong> — secure yours now.</p>
+        <div class="payment-hero-meta">
+          <span>&#10003; Live Learning</span>
+          <span>&#10003; Industry Mentors</span>
+          <span>&#10003; Official Certificate</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="payment-section">
+    <div class="container">
+      <div class="payment-grid">
+
+        <!-- Order Summary -->
+        <div class="order-summary" data-animate="fade-right" data-delay="100">
+          <div class="summary-header">
+            <h2>Order Summary</h2>
+            <div class="header-underline"></div>
+          </div>
+          <div class="summary-content">
+            <div class="summary-item">
+              <span class="summary-label">Service</span>
+              <span class="summary-value">Masterclass</span>
+            </div>
+            <div class="summary-item">
+              <span class="summary-label">Package</span>
+              <span class="summary-value">Standard</span>
+            </div>
+            <div class="summary-item">
+              <span class="summary-label">Duration</span>
+              <span class="summary-value">Sunday (12PM to 3PM)</span>
+            </div>
+            <div class="summary-item">
+              <span class="summary-label">Mode</span>
+              <span class="summary-value">Online</span>
+            </div>
+            <div class="summary-divider"></div>
+            <div class="summary-total">
+              <span class="total-label">Total Amount</span>
+              <span class="total-value">₹47 ($0.50)</span>
+            </div>
+            <p class="summary-note">This is a one-time enrollment fee of <strong>₹47 ($0.50)</strong> for the Skip9to5 Trading Masterclass — Standard package.</p>
+          </div>
+        </div>
+
+        <!-- Payment Details -->
+        <div class="payment-details" data-animate="fade-left" data-delay="200">
+          <div class="details-header">
+            <h2>Enrollment Details</h2>
+            <div class="header-underline"></div>
+          </div>
+          <form id="paymentForm" class="payment-form">
+            <p class="required-note">* indicates required field</p>
+
+            <div class="form-group">
+              <label for="fullName">Full Name *</label>
+              <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number *</label>
+              <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+            </div>
+
+            <div class="form-group">
+              <label for="service">Service *</label>
+              <input type="text" id="service" name="service" value="Masterclass" readonly>
+            </div>
+
+            <div class="form-group">
+              <label for="package">Package *</label>
+              <input type="text" id="package" name="package" value="Standard" readonly>
+            </div>
+
+            <div class="form-group">
+              <label for="amount">Amount *</label>
+              <input type="text" id="amount" name="amount" value="₹47 ($0.50)" readonly>
+            </div>
+
+            <div class="form-group">
+              <label for="paymentMethod">Payment Method *</label>
+              <input type="text" id="paymentMethod" name="paymentMethod" value="Crypto" readonly>
+            </div>
+
+            <div class="form-group">
+              <label>Select Payment Method</label>
+              <div class="payment-methods">
+                <button type="button" class="payment-method-btn" id="proceedCryptoBtn">
+                  <svg viewBox="0 0 24 24" width="24" height="24" fill="none"><circle cx="12" cy="12" r="12" fill="#F7931A"/><path d="M15.5 10.2c.2-1.3-.8-2-2.1-2.5l.4-1.7-1-.3-.4 1.6-.8-.2.4-1.6-1-.3-.4 1.7-2.1-.5-.3 1.1s.7.2.7.2c.4.1.5.4.4.6l-1 4c0 .2-.2.4-.5.3l-.7-.2-.5 1.2 2 .5-.4 1.7 1 .3.4-1.7.8.2-.4 1.7 1 .3.4-1.7c1.7.3 3 .2 3.5-1.4.4-1.2 0-1.9-.9-2.4.6-.1 1.1-.6 1.2-1.4zm-2.2 3.1c-.3 1.2-2.3.6-3 .4l.5-2.2c.7.2 2.8.5 2.5 1.8zm.3-3.1c-.3 1.1-2 .5-2.5.4l.5-2c.5.1 2.2.4 2 1.6z" fill="#fff"/></svg>
+                  <span>Crypto</span>
+                </button>
+              </div>
+            </div>
+
+            <button type="button" class="confirm-payment-btn" id="mcPayNowBtn">Pay Now &#8594;</button>
+
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Payment Modal -->
+  <div class="payment-modal" id="paymentModal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-col footer-col--address">
+        <div class="footer-logo">
+          <img src="skip.png" alt="Skip9to5 Logo" class="footer-logo-img" />
+        </div>
+        <h4>Corporate Address</h4>
+        <p>Finloop Tech Pvt Ltd<br />
+          13/470, VIN Nivas, Thottichal, Kuniyan,<br />
+          Taliparamba, Karivellur, Kannur,<br />
+          Kerala, 670521</p>
+        <p>9/483, Opposite Infopark &ndash; Smart City Short Road,<br />
+          Edachira, Kakkanad,<br />
+          Kochi, Kerala 682030</p>
+        <div class="footer-policies">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms &amp; Conditions</a>
+          <a href="#">Shipping Policy</a>
+          <a href="#">Refund Policy</a>
+        </div>
+      </div>
+      <div class="footer-col footer-col--contact">
+        <h4>Contact Us</h4>
+        <p><span class="footer-icon">&#128222;</span> <a href="tel:+916235913844">+91 6235 913 844</a></p>
+        <p><span class="footer-icon">&#9993;</span> <a href="mailto:support@havenark.in">support@havenark.in</a></p>
+        <h4 style="margin-top:36px">Business Hours</h4>
+        <p class="footer-hours-sub">Our Customer Support is Available at the Following Hours</p>
+        <p>Mon-Fri: 9:00 AM &ndash; 6:00 PM IST<br />
+          Sat: 10:00 AM &ndash; 2:00 PM IST<br />
+          Sun: Closed</p>
+        <p class="footer-hours-note">We strive to respond to all email inquiries within 24 hours.</p>
+      </div>
+      <div class="footer-col footer-col--nav">
+        <a href="index.html" class="footer-nav-home">Home</a>
+        <a href="index.html#mentors">About Us</a>
+        <a href="masterclass.html">Masterclass</a>
+        <a href="index.html#courses">Courses</a>
+        <a href="community.html">Community</a>
+        <a href="index.html#testimonials">Success Stories</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Skip9to5. All rights reserved.</span>
+      <div class="footer-socials">
+        <a href="#" class="fs-icon">&#128100;</a>
+        <a href="#" class="fs-icon">&#128247;</a>
+        <a href="#" class="fs-icon">in</a>
+        <a href="#" class="fs-icon">&#9654;</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="float-social">
+    <a href="#" class="float-yt">&#9654;</a>
+    <a href="#" class="float-wa">&#128172;</a>
+  </div>
+
+  <script>
+    const navIsland = document.getElementById('navIsland');
+    const navHamburger = document.getElementById('navHamburger');
+    const navLinks = document.getElementById('navLinks');
+    window.addEventListener('scroll', () => {
+      navIsland.classList.toggle('scrolled', window.scrollY > 60);
+    });
+    navHamburger.addEventListener('click', () => {
+      navHamburger.classList.toggle('open');
+      navLinks.classList.toggle('open');
+    });
+    document.addEventListener('click', (e) => {
+      if (!navIsland.contains(e.target)) {
+        navHamburger.classList.remove('open');
+        navLinks.classList.remove('open');
+      }
+    });
+  </script>
+  <script src="masterclass-crypto-payment.js"></script>
+  <script>
+    // Crypto button opens picker directly — capture to override masterclass-crypto-payment.js
+    document.getElementById('proceedCryptoBtn').addEventListener('click', function(e) {
+      e.stopImmediatePropagation();
+      var fullName = document.getElementById('fullName').value.trim();
+      var email    = document.getElementById('email').value.trim();
+      var phone    = document.getElementById('phone').value.trim();
+      if (!fullName || !email || !phone) { alert('Please fill in your name, email, and phone number first.'); return; }
+      showMcCryptoPicker();
+    }, true);
+
+    document.getElementById('mcPayNowBtn').addEventListener('click', function() {
+      var fullName = document.getElementById('fullName').value.trim();
+      var email    = document.getElementById('email').value.trim();
+      var phone    = document.getElementById('phone').value.trim();
+      if (!fullName || !email || !phone) { alert('Please fill in your name, email, and phone number first.'); return; }
+      if (!document.getElementById('proceedCryptoBtn').classList.contains('active')) { alert('Please select a payment method.'); return; }
+    });
+    var mcCryptoNetworks = {
+      'SOL (Solana)':  { color: '#9945FF', badge: 'Solana Network',   address: '2xr2ThnuxnTrc1rFWjUT1C6NRzDfmfU5MqrHVacv5Aeq', note: 'Send SOL on Solana network only' },
+      'ETH (ERC20)':   { color: '#627EEA', badge: 'Ethereum Network', address: '0xCd424e531E8CfAFA81e3f9e9C13cd1347a918af7', note: 'Send ETH on Ethereum network only' },
+      'BTC (Bitcoin)': { color: '#F7931A', badge: 'Bitcoin Network',  address: 'bc1qhdtk8w44mnrefrw2xupz247l7q95du9yxy4csj', note: 'Send BTC on Bitcoin network only' },
+      'USDT (TRC20)':  { color: '#EF0027', badge: 'TRON Network',     address: 'TUQzu563nPkxcF6aF5HQf6BvACcB5izsqR', note: 'Send USDT on TRC20 (TRON) network only' },
+      'USDT (ERC20)':  { color: '#627EEA', badge: 'Ethereum Network', address: '0xCd424e531E8CfAFA81e3f9e9C13cd1347a918af7', note: 'Send USDT on ERC20 (Ethereum) network only' },
+      'USDT (BEP20)':  { color: '#F0B90B', badge: 'BNB Smart Chain',  address: '0xCd424e531E8CfAFA81e3f9e9C13cd1347a918af7', note: 'Send USDT on BEP20 (BSC) network only' }
+    };
+
+    function showMcCryptoPicker() {
+      var modalBody = document.getElementById('modalBody');
+      modalBody.innerHTML = '<h3 class="modal-title">Select Crypto Network</h3>' +
+        '<p class="modal-note" style="margin-bottom:20px">Choose the network you want to pay with</p>' +
+        '<div class="crypto-network-list">' +
+        Object.entries(mcCryptoNetworks).map(function(e) {
+          return '<button class="crypto-network-btn" data-net="' + e[0] + '">' +
+            '<div class="cn-dot" style="background:' + e[1].color + '"></div>' +
+            '<div class="cn-info"><strong>' + e[0] + '</strong><span>' + e[1].badge + '</span></div>' +
+            '<div class="cn-arrow">&#8250;</div></button>';
+        }).join('') + '</div>';
+      document.getElementById('paymentModal').classList.add('active');
+      modalBody.querySelectorAll('.crypto-network-btn').forEach(function(b) {
+        b.addEventListener('click', function() { showMcCryptoQR(this.dataset.net); });
+      });
+    }
+
+    function showMcCryptoQR(name) {
+      var cfg = mcCryptoNetworks[name];
+      var modalBody = document.getElementById('modalBody');
+      modalBody.innerHTML =
+        '<button class="crypto-back-btn" id="mcCryptoBack">&#8249; Back</button>' +
+        '<h3 class="modal-title">' + name + ' Payment</h3>' +
+        '<div style="text-align:center;">' +
+        '<div class="crypto-network-badge" style="background:' + cfg.color + '20;border-color:' + cfg.color + '60;color:' + cfg.color + ';display:inline-block;margin:0 auto 12px auto;">' + cfg.badge + '</div></div>' +
+        '<div class="qr-container" style="display:flex;justify-content:center;align-items:center;text-align:center;"><img src="' + (name === 'USDT (BEP20)' ? 'udt bep20.jpeg' : name === 'USDT (ERC20)' ? 'usdt erc.jpeg' : name === 'USDT (TRC20)' ? 'usdt trc.jpeg' : name === 'BTC (Bitcoin)' ? 'usdt btc.jpeg' : name === 'ETH (ERC20)' ? 'eth.jpeg' : name === 'SOL (Solana)' ? 'solana.jpeg' : 'https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=' + encodeURIComponent(cfg.address)) + '" alt="' + name + ' QR" style="width:200px;height:200px;display:block;margin:0 auto;"/></div>' +
+        '<div class="upi-info"><p class="upi-label">Wallet Address</p>' +
+        '<div class="upi-id crypto-addr"><span id="mcAddrText" style="font-size:11px;word-break:break-all">' + cfg.address + '</span>' +
+        '<button class="copy-btn" id="mcCopyBtn">&#128203; Copy</button></div>' +
+        '<p class="scan-note" style="color:#e8a020;font-size:12px;margin-top:8px">&#9888;&#65039; ' + cfg.note + '</p>' +
+        '<p class="scan-note">Amount: <strong style="color:#d9a441">&#8377;47 ($0.50)</strong><br/>Masterclass &mdash; Standard</p></div>' +
+        '<div class="modal-footer"><p class="modal-note">After sending, click below and enter your transaction hash</p>' +
+        '<button class="complete-payment-btn" id="mcCryptoDoneBtn">I\'ve Completed the Payment</button></div>';
+      document.getElementById('mcCryptoBack').addEventListener('click', showMcCryptoPicker);
+      document.getElementById('mcCopyBtn').addEventListener('click', function() {
+        navigator.clipboard.writeText(cfg.address).then(function() {
+          document.getElementById('mcCopyBtn').textContent = '\u2713 Copied!';
+          setTimeout(function() { document.getElementById('mcCopyBtn').textContent = '\uD83D\uDCCB Copy'; }, 1500);
+        });
+      });
+      document.getElementById('mcCryptoDoneBtn').addEventListener('click', function() { showMcTxForm('Crypto \u2014 ' + name); });
+    }
+
+    function showMcTxForm(methodLabel) {
+      var modalBody = document.getElementById('modalBody');
+      modalBody.innerHTML = '<h3 class="modal-title">Enter Transaction Details</h3>' +
+        '<form id="mcTxForm" class="transaction-form">' +
+        '<div class="form-group"><label for="mcCryptoTxId">Transaction Hash (TxID) *</label>' +
+        '<input type="text" id="mcCryptoTxId" placeholder="Enter transaction hash" required/>' +
+        '<p class="form-note">Find this in your crypto wallet after sending</p></div>' +
+        '<button type="submit" class="confirm-payment-btn">CONFIRM PAYMENT</button></form>';
+      document.getElementById('mcTxForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        var txId = document.getElementById('mcCryptoTxId').value.trim();
+        if (!txId) { alert('Please enter a valid transaction hash.'); return; }
+        var payload = {
+          fullName:      document.getElementById('fullName').value,
+          email:         document.getElementById('email').value,
+          phone:         document.getElementById('phone').value,
+          service:       document.getElementById('service').value,
+          package:       document.getElementById('package').value,
+          amount:        document.getElementById('amount').value,
+          paymentMethod: methodLabel,
+          transactionId: txId
+        };
+        var sb = document.querySelector('#mcTxForm .confirm-payment-btn');
+        if (sb) { sb.disabled = true; sb.textContent = 'Submitting...'; }
+        fetch('https://script.google.com/macros/s/AKfycbwAZ5fuUTDqyUKMmpOMTJRNegrKZA231-qbkX6cAcCph6aa6Asw-C2ogMoKsN478k8Q/exec', { method: 'POST', body: JSON.stringify(payload) })
+          .then(function() { showMcSuccess(payload); }).catch(function() { showMcSuccess(payload); });
+      });
+    }
+
+    function showMcSuccess(payload) {
+      document.getElementById('modalBody').innerHTML = '<div class="success-animation"><div class="success-checkmark"><svg width="80" height="80" viewBox="0 0 80 80"><circle cx="40" cy="40" r="38" fill="#d9a441" stroke="#d9a441" stroke-width="2"/><path d="M25 40 L35 50 L55 30" stroke="#000" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3 class="success-title">Payment Submitted!</h3><p class="success-message">Your payment has been received successfully.</p><p class="success-redirect">Redirecting to your order summary...</p></div>';
+      sessionStorage.setItem('skip9to5_order', JSON.stringify(payload));
+      setTimeout(function() { window.location.href = 'order-summary.html'; }, 2000);
+    }
+  </script>
+  <script src="animate.js"></script>
+</body>
+
+</html>

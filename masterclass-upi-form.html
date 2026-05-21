@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masterclass UPI Payment - Skip9to5</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="payment.css">
+</head>
+
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="navbar-island" id="navIsland">
+      <div class="logo">
+        <img src="skip.png" alt="Skip9to5 Logo" class="nav-logo-img" />
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#mentors">About Us</a></li>
+        <li><a href="masterclass.html" class="active">Masterclass</a></li>
+        <li><a href="index.html#courses">Courses</a></li>
+        <li><a href="community.html">Community</a></li>
+        <li><a href="index.html#testimonials">Success Stories</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+      <div class="nav-actions"></div>
+      <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <section class="payment-hero">
+    <div class="container">
+      <div class="payment-hero-content" data-animate="fade-up">
+        <span class="payment-hero-badge">&#127891; Skip9to5 Trading Masterclass</span>
+        <h1>Complete Your <span class="payment-highlight">Masterclass Enrollment</span></h1>
+        <p>You're one step away from joining Skip9to5's Trading Masterclass.<br />Seats are <strong>limited</strong> — secure yours now.</p>
+        <div class="payment-hero-meta">
+          <span>&#10003; Live Learning</span>
+          <span>&#10003; Industry Mentors</span>
+          <span>&#10003; Official Certificate</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="payment-section">
+    <div class="container">
+      <div class="payment-grid">
+
+        <!-- Order Summary -->
+        <div class="order-summary" data-animate="fade-right" data-delay="100">
+          <div class="summary-header">
+            <h2>Order Summary</h2>
+            <div class="header-underline"></div>
+          </div>
+          <div class="summary-content">
+            <div class="summary-item">
+              <span class="summary-label">Service</span>
+              <span class="summary-value">Masterclass</span>
+            </div>
+            <div class="summary-item">
+              <span class="summary-label">Package</span>
+              <span class="summary-value">Standard</span>
+            </div>
+            <div class="summary-item">
+              <span class="summary-label">Duration</span>
+              <span class="summary-value">Sunday (12PM to 3PM)</span>
+            </div>
+            <div class="summary-item">
+              <span class="summary-label">Mode</span>
+              <span class="summary-value">Online</span>
+            </div>
+            <div class="summary-divider"></div>
+            <div class="summary-total">
+              <span class="total-label">Total Amount</span>
+              <span class="total-value">₹47 ($0.50)</span>
+            </div>
+            <p class="summary-note">This is a one-time enrollment fee of <strong>₹47 ($0.50)</strong> for the Skip9to5 Trading Masterclass — Standard package.</p>
+          </div>
+        </div>
+
+        <!-- Enrollment Details -->
+        <div class="payment-details" data-animate="fade-left" data-delay="200">
+          <div class="details-header">
+            <h2>Enrollment Details</h2>
+            <div class="header-underline"></div>
+          </div>
+          <form id="paymentForm" class="payment-form">
+            <p class="required-note">* indicates required field</p>
+
+            <div class="form-group">
+              <label for="fullName">Full Name *</label>
+              <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number *</label>
+              <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+            </div>
+
+            <div class="form-group">
+              <label for="service">Service *</label>
+              <input type="text" id="service" name="service" value="Masterclass" readonly>
+            </div>
+
+            <div class="form-group">
+              <label for="package">Package *</label>
+              <input type="text" id="package" name="package" value="Standard" readonly>
+            </div>
+
+            <div class="form-group">
+              <label for="amount">Amount *</label>
+              <input type="text" id="amount" name="amount" value="₹47 ($0.50)" readonly>
+            </div>
+
+            <div class="form-group">
+              <label for="paymentMethod">Payment Method *</label>
+              <input type="text" id="paymentMethod" name="paymentMethod" value="UPI" readonly>
+            </div>
+
+            <button type="button" class="confirm-payment-btn" id="proceedBtn">Verify Payment &#8594;</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Payment Modal -->
+  <div class="payment-modal" id="paymentModal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="footer-col footer-col--address">
+        <div class="footer-logo">
+          <img src="skip.png" alt="Skip9to5 Logo" class="footer-logo-img" />
+        </div>
+        <h4>Corporate Address</h4>
+        <p>Finloop Tech Pvt Ltd<br />
+          13/470, VIN Nivas, Thottichal, Kuniyan,<br />
+          Taliparamba, Karivellur, Kannur,<br />
+          Kerala, 670521</p>
+        <p>9/483, Opposite Infopark &ndash; Smart City Short Road,<br />
+          Edachira, Kakkanad,<br />
+          Kochi, Kerala 682030</p>
+        <div class="footer-policies">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms &amp; Conditions</a>
+          <a href="#">Shipping Policy</a>
+          <a href="#">Refund Policy</a>
+        </div>
+      </div>
+      <div class="footer-col footer-col--contact">
+        <h4>Contact Us</h4>
+        <p><span class="footer-icon">&#128222;</span> <a href="tel:+916235913844">+91 6235 913 844</a></p>
+        <p><span class="footer-icon">&#9993;</span> <a href="mailto:support@havenark.in">support@havenark.in</a></p>
+        <h4 style="margin-top:36px">Business Hours</h4>
+        <p class="footer-hours-sub">Our Customer Support is Available at the Following Hours</p>
+        <p>Mon-Fri: 9:00 AM &ndash; 6:00 PM IST<br />
+          Sat: 10:00 AM &ndash; 2:00 PM IST<br />
+          Sun: Closed</p>
+        <p class="footer-hours-note">We strive to respond to all email inquiries within 24 hours.</p>
+      </div>
+      <div class="footer-col footer-col--nav">
+        <a href="index.html" class="footer-nav-home">Home</a>
+        <a href="index.html#mentors">About Us</a>
+        <a href="masterclass.html">Masterclass</a>
+        <a href="index.html#courses">Courses</a>
+        <a href="community.html">Community</a>
+        <a href="index.html#testimonials">Success Stories</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Skip9to5. All rights reserved.</span>
+      <div class="footer-socials">
+        <a href="#" class="fs-icon">&#128100;</a>
+        <a href="#" class="fs-icon">&#128247;</a>
+        <a href="#" class="fs-icon">in</a>
+        <a href="#" class="fs-icon">&#9654;</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="float-social">
+    <a href="#" class="float-yt">&#9654;</a>
+    <a href="#" class="float-wa">&#128172;</a>
+  </div>
+
+  <script>
+    const navIsland = document.getElementById('navIsland');
+    const navHamburger = document.getElementById('navHamburger');
+    const navLinks = document.getElementById('navLinks');
+    window.addEventListener('scroll', () => {
+      navIsland.classList.toggle('scrolled', window.scrollY > 60);
+    });
+    navHamburger.addEventListener('click', () => {
+      navHamburger.classList.toggle('open');
+      navLinks.classList.toggle('open');
+    });
+    document.addEventListener('click', (e) => {
+      if (!navIsland.contains(e.target)) {
+        navHamburger.classList.remove('open');
+        navLinks.classList.remove('open');
+      }
+    });
+  </script>
+  <script src="masterclass-upi-form.js"></script>
+  <script src="animate.js"></script>
+</body>
+
+</html>
